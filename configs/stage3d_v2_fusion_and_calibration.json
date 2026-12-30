@@ -1,0 +1,58 @@
+{
+  "alpha_video": 0.46,
+  "alpha_audio": 0.54,
+  "val_wf1_late_fusion": 0.8885676972727379,
+  "multipliers": {
+    "late_fusion_v2": {
+      "values": [
+        1.1,
+        1.1,
+        1.0,
+        1.025,
+        1.125
+      ],
+      "by_class": {
+        "background": 1.1,
+        "kill": 1.1,
+        "death": 1.0,
+        "knockdown": 1.025,
+        "grenade_throw": 1.125
+      },
+      "val_composite": 0.8738
+    },
+    "feature_fusion_v2": {
+      "values": [
+        1.125,
+        1.0,
+        1.0,
+        1.225,
+        1.0
+      ],
+      "by_class": {
+        "background": 1.125,
+        "kill": 1.0,
+        "death": 1.0,
+        "knockdown": 1.225,
+        "grenade_throw": 1.0
+      },
+      "val_composite": 0.8462
+    },
+    "modality_attn_v2": {
+      "values": [
+        1.225,
+        1.125,
+        1.0,
+        0.8,
+        1.0
+      ],
+      "by_class": {
+        "background": 1.225,
+        "kill": 1.125,
+        "death": 1.0,
+        "knockdown": 0.8,
+        "grenade_throw": 1.0
+      },
+      "val_composite": 0.8349
+    }
+  }
+}

@@ -1,0 +1,22 @@
+Stage,Model,Test_Acc,Note
+3A (Frozen),video_only,0.6787,Frozen X-CLIP-B/16
+3A (Frozen),audio_only,0.7169,Frozen PANNs CNN14
+3A (Frozen),feature_fusion,0.7753,Concat + MLP (3-seed)
+3A (Frozen),modality_attn_v2,0.7753,Stage 3B gated-concat baseline
+3A (Frozen),late_fusion,0.7157,Weighted prob average
+3C (PANNs FT),video_only,0.6787,Frozen X-CLIP-B/16
+3C (PANNs FT),audio_only,0.7674,Fine-tuned PANNs CNN14
+3C (PANNs FT),feature_fusion,0.7888,Concat + MLP (3-seed)
+3C (PANNs FT),modality_attn_v2,0.7809,Attention gating (3-seed)
+3C (PANNs FT),late_fusion,0.7865,Weighted prob average
+3D-v1 (X-CLIP v1),video_only,0.8124,Fine-tuned X-CLIP v1
+3D-v1 (X-CLIP v1),audio_only,0.7674,Fine-tuned PANNs CNN14
+3D-v1 (X-CLIP v1),feature_fusion,0.8281,Concat + MLP (3-seed)
+3D-v1 (X-CLIP v1),modality_attn_v2,0.827,Attention gating (3-seed)
+3D-v1 (X-CLIP v1),late_fusion,0.8348,Weighted prob average
+3D-v2 (Final),video_only,0.864,X-CLIP v2 (val_WF1 + 4x death OS)
+3D-v2 (Final),audio_only,0.7674,Fine-tuned PANNs CNN14
+3D-v2 (Final),feature_fusion,0.8584,Concat + MLP (3-seed)
+3D-v2 (Final),modality_attn_v2,0.8551,Attention gating (3-seed)
+3D-v2 (Final),late_fusion,0.8899,Uncalibrated (0.46 V / 0.54 A)
+3D-v2 (Final),late_fusion_cal,0.8933,Val-calibrated (0.46 V / 0.54 A)

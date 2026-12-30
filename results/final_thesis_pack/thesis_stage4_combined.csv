@@ -1,0 +1,7 @@
+Video,Raw_s,Reel_s,Compression_pct,Clips,RTF,Note
+"livik_006.mp4
+(In-Domain)",468.3,270.0,42.3,19,,Test Recall 100.0% | F1 0.970
+"erangel_001.mp4
+(In-Domain)",1128.0,384.0,66.0,38,1.77,Test Recall 81.3% | F1 0.911
+"Tacaz 05:45–10:45
+(Unseen OOD)",300.0,101.0,66.3,10,2.32,10/10 Clips Verified Valid

@@ -1,0 +1,4 @@
+timestamp,start_sec,end_sec,true_label,hl_smooth_peak,video_hl_peak,audio_hl_peak
+14:10,850.66,851.66,knockdown,0.5,0.283,0.989
+15:20,920.739,921.739,grenade_throw,0.482,0.996,0.084
+15:34,934.231,935.231,grenade_throw,0.455,0.996,0.338

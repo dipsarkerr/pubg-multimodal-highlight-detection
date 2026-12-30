@@ -73,4 +73,4 @@ pubg-multimodal-highlight-detection/
 │   └── 08_thesis_tables_and_figures.ipynb
 └── results/
     ├── final_thesis_pack/                           # fig1–fig7 (300 DPI), CSVs, thesis_tables_markdown.md
-    └── stage4_timelines/                            # livik_006, erangel_001, and unseen Tacaz timeline PNGs"# pubg-multimodal-highlight-detection" 
+    └── stage4_timelines/                            # livik_006, erangel_001, and unseen Tacaz timeline PNGs 
