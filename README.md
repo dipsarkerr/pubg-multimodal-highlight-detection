@@ -1,6 +1,6 @@
 # Automated Highlight Detection in PUBG Mobile Gameplay Using Multimodal Deep Learning
 
-**Author:** Safaiyat Jamil  
+**Author:** Shartho Sarker Dip  
 **Institution:** International University of Business Agriculture and Technology (IUBAT), Dhaka, Bangladesh  
 **Core Architecture:** Fine-tuned **X-CLIP-B/16** (Video) + Fine-tuned **PANNs CNN14** (Audio) with validation-locked calibrated Late Fusion (`late_fusion_v2_cal`)
 
